@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="J0K4aqQUUU-7C8lI16h1vw" Reference="PG0I1FpTJkmYIezsB-HTBw/elFCITb4WkOy3_lm6CWoSA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.micuenta.metrogas.com.ar/sites" DesignTimeRectangle="1716, 183, 178, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='toolHeaderUserItem-internalBtn' innertext='Ignacio Spahr*' /&gt;" Guid="3851b1f8-ca82-4daa-a99c-69e560833e16" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Oficina Virtual MetroGAS' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="1db6873e9255249fe6b1f9d81b25361b.jpg" xmlns="">1db6873e9255249fe6b1f9d81b25361b.jpg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

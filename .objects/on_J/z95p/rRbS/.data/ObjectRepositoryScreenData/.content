@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="Ro3QwZ3DQkG2UzWgxEIRkA" Reference="PG0I1FpTJkmYIezsB-HTBw/W-L83_wVt0WHIl9PEA7tYQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="z9YdVKDLLUmwIHqN3iDpTQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAADvSURBVDhP3ZExakJREEWPhbZa6R50HT8Wf3pRsJFkCzEbsVD70eCkESxMVmAvWE3UHVgL8oIhPzFPlEA6D9xq5l6GO3DDJOMi7VmH3rLDy7YYjy8jlkcsIZ3MaUz3DFd7Ru9z1BPU8/H6D2I5xKqI9RHbkVqgMQ0MV4GRB9R3qPdRr6Kei81lxB4RWyMWPnUekGmNehf1cmZuIrZA7PBtvh5w1AH1BerNY0DrHwGt7IoKYl3ENn8I2KD+hHrlVw1fJdYQG1wpcYB67bzEU8QKiNVJJ68nb3xDvY56IV6/zN1zifbsnt7yAduW4vEN8QHHjdCWa8UrvgAAAABJRU5ErkJggg==" Reference="PG0I1FpTJkmYIezsB-HTBw/W-L83_wVt0WHIl9PEA7tYQ" Selector="&lt;html app='chrome.exe' title='MetroGAS*' /&gt;" Url="metrogas.com.ar" Version="V3">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="ed941959a70c9a6c1b548b3e06ac2e73.jpg" xmlns="">ed941959a70c9a6c1b548b3e06ac2e73.jpg</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CERETTI 2515 13 G 1431 …",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Z1LpKDWnPUagvvWyD10uaA",
+  "Reference": "rlBXCzZHv0SMS_0QdDZj8A/Z1LpKDWnPUagvvWyD10uaA",
+  "ParentRef": "rlBXCzZHv0SMS_0QdDZj8A/91X7mPQEu0eCVNGPClZtMg",
+  "Created": "2026-06-24T00:08:51.6571236Z",
+  "Updated": "2026-06-24T00:08:51.6571236Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.34.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

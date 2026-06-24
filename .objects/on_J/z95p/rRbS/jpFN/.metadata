@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Iniciar Sesión",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "jpFNXK8JdEKSxMVZagMqrQ",
+  "Reference": "rlBXCzZHv0SMS_0QdDZj8A/jpFNXK8JdEKSxMVZagMqrQ",
+  "ParentRef": "rlBXCzZHv0SMS_0QdDZj8A/rRbScXf7NUO9jXXL-kw5FQ",
+  "Created": "2026-06-21T22:39:05.5968425Z",
+  "Updated": "2026-06-21T22:39:05.5968425Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.34.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

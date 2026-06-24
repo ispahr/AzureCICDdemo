@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5L9hCZubJk6QVO79g9oGtA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.micuenta.metrogas.com.ar/sites" DesignTimeRectangle="684, 265, 556, 16" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='CERETTI 2515 13 G 1431 VILLA URQUIZA' tag='SPAN' /&gt;" Guid="09d55b3e-2c31-4e24-982d-02e3e17cd07c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Oficina Virtual MetroGAS' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="bcacd43e86cb909f0a528bef2e789154.jpg" xmlns="">0KVLPbTl8fUuiBjxVHxSTnA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

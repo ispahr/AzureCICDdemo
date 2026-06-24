@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FwaG5T_3TEaw8itIyDkcsA" Reference="PG0I1FpTJkmYIezsB-HTBw/JhPZEorkEk2juuI9xyrCIg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="asskova9q.accounts.ondemand.com/saml2/idp/sso/asskova9q.accounts.ondemand.com" DesignTimeRectangle="1010, 294, 409, 37" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='j_username' tag='INPUT' /&gt;" Guid="ac86a06d-1ebc-4f95-bea8-fad05e4a0109" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Acceso Mi Cuenta: Iniciar sesión' /&gt;" SearchSteps="FuzzySelector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="6c1fa1095095055436c5ee0765661b0c.jpg" xmlns="">6c1fa1095095055436c5ee0765661b0c.jpg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

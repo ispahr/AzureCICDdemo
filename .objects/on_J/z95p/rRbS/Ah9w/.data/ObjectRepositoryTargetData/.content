@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Dj4OQuV1HE2ojgcaT3-mlg" Reference="PG0I1FpTJkmYIezsB-HTBw/x1-mt_-TBUmtPseSMOcm5Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="metrogas.com.ar" DesignTimeRectangle="1105, 203, 152, 42" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='h-desc' tag='DIV' visibleinnertext='OFICINA VIRTUAL*MI CUENTA' /&gt;" Guid="645e69ed-e9b0-4e4b-8bd0-4cf25ec72dd0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='MetroGAS - Damos calor - Distribución de gas natural en Argentina' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="6a75648350e697f67449ec8b89d70d4f.jpg" xmlns="">6a75648350e697f67449ec8b89d70d4f.jpg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

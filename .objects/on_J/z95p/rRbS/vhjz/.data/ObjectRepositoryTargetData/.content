@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OZTd8cR3a0Wo8mWuGcWCuw" Reference="PG0I1FpTJkmYIezsB-HTBw/pQg8gQGr1UiL78NhTpq3Xg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="metrogas.com.ar" DesignTimeRectangle="1060, 292, 196, 29" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='MetroGAS - Damos calor - Distribución de gas natural en Argentin*' role='document' /&gt;&lt;ctrl name='Hogares' role='link' /&gt;" Guid="858edfed-aad0-4c76-96af-bf7442074269" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='MetroGAS - Damos calor - Distribución de gas natural en Argentin*' /&gt;" SearchSteps="Selector" SelectionStrategy="AA" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="00cd019df164c10b6c679342657b3ec3.jpg" xmlns="">00cd019df164c10b6c679342657b3ec3.jpg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

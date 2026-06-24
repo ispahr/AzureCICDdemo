@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Oficina Virtual MetroGAS",
+  "Type": "Screen",
+  "Id": "91X7mPQEu0eCVNGPClZtMg",
+  "Reference": "rlBXCzZHv0SMS_0QdDZj8A/91X7mPQEu0eCVNGPClZtMg",
+  "ParentRef": "rlBXCzZHv0SMS_0QdDZj8A/z95piiNx2UC7OsVbemjMxQ",
+  "Created": "2026-06-24T00:03:55.8318942Z",
+  "Updated": "2026-06-24T00:03:55.8318942Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.34.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

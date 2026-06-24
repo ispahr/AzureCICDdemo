@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Cambiar",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "ASfEncC1kUCX64KZZ7ZEmA",
+  "Reference": "rlBXCzZHv0SMS_0QdDZj8A/ASfEncC1kUCX64KZZ7ZEmA",
+  "ParentRef": "rlBXCzZHv0SMS_0QdDZj8A/91X7mPQEu0eCVNGPClZtMg",
+  "Created": "2026-06-24T00:06:47.4320638Z",
+  "Updated": "2026-06-24T00:06:47.4320638Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.34.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

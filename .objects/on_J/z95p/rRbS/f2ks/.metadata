@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Iniciar sesión",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "f2ksmJ6jEUmtj1atLQolzA",
+  "Reference": "rlBXCzZHv0SMS_0QdDZj8A/f2ksmJ6jEUmtj1atLQolzA",
+  "ParentRef": "rlBXCzZHv0SMS_0QdDZj8A/rRbScXf7NUO9jXXL-kw5FQ",
+  "Created": "2026-06-21T22:39:24.5647154Z",
+  "Updated": "2026-06-21T22:39:24.5647154Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.34.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

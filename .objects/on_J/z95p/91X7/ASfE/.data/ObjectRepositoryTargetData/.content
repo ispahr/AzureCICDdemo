@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UY-7LGeEREqVZWz7qZ3tsQ" Reference="rlBXCzZHv0SMS_0QdDZj8A/ASfEncC1kUCX64KZZ7ZEmA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.micuenta.metrogas.com.ar/sites" DesignTimeRectangle="1370, 269, 81, 29" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Cambiar' id='__button4' tag='BUTTON' /&gt;" Guid="f45b4005-fd58-4bc3-b434-f5922e78f46a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*MetroGAS*' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="f60965ae3672918e9747a1a245b50b15.jpg" xmlns="">08s2tIroCRkqD_oC5NVT_8w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
