@@ -1,0 +1,22 @@
+# Starter pipeline
+# Start with a minimal pipeline that you can customize to build and deploy your code.
+# Add steps that build, run tests, deploy, and more:
+# https://aka.ms/yaml
+
+trigger:
+- main
+
+pool:
+  name: Ignacio
+  agent: Ignacio
+
+steps:
+- 
+- task: UiPathTest@6
+  inputs:
+    testTarget: 'TestSet'
+    orchestratorConnection: 'UiPaht_Cloud_Connection'
+    testSet: 'project.json'
+    folderName: 'AzureCICDTesting'
+    testReportDestination: 'result.json'
+    traceLevel: 'Information'
