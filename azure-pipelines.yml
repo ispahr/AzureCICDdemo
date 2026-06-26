@@ -11,7 +11,6 @@ pool:
   agent: Ignacio
 
 steps:
-- 
 - task: UiPathTest@6
   inputs:
     testTarget: 'TestSet'
